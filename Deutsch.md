@@ -14,6 +14,9 @@ Diese [Github-Seite des Projekts](https://github.com/fipguide/fipguide.github.io
 2. Zur Qualitätssicherung kann nicht jeder direkt in diesem Repository Informationen bearbeiten. Daher musst du dir zuerst einen _Fork_ erstellen. Um einen Fork des Repositorys zu erstellen, öffne es zunächst: https://github.com/fipguide/fipguide.github.io
 3. Erstelle einen Fork mit dem Button _Fork_:
    ![Fork erstellen](images/fork1.png)
+4. Erstelle den Fork im Bereich deines persönlichen Nutzers als _Owner_. Die anderen Felder sind optional und können die Standardwerte behalten. Der Fork kann mit _Create Fork_ jetzt erstellt werden:
+   ![Fork erstellen Details](images/fork2.png)
+5. Du verfügst jetzt über deine persönliche Kopie des FIPGuides,
 
 ## Informationen bearbeiten
 
