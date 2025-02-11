@@ -11,41 +11,56 @@ Wenn du Informationen beitragen möchtest, ohne sie selbst zu bearbeiten, schick
 Diese [Github-Seite des Projekts](https://github.com/fipguide/fipguide.github.io) und ihr Inhalt wird im folgenden als _Repository_ bezeichnet.
 
 1. Um Informationen bearbeiten zu können, musst du mit deinem GitHub Konto angemeldet sein. Wenn du noch kein kostenloses Konto besitzt, erstelle dir eins.
-2. Zur Qualitätssicherung kann nicht jeder direkt in diesem Repository Informationen bearbeiten. Daher musst du dir zuerst einen _Fork_ erstellen. Um einen Fork des Repositorys zu erstellen, öffne es zunächst: https://github.com/fipguide/fipguide.github.io
+2. Zur Qualitätssicherung kann nicht jeder direkt in diesem Repository Informationen bearbeiten. Daher musst du dir vor der ersten Bearbeitung einen _Fork_ erstellen. Um einen Fork des Repositorys zu erstellen, öffne es zunächst: https://github.com/fipguide/fipguide.github.io
 3. Erstelle einen Fork mit dem Button _Fork_:
    ![Fork erstellen](images/fork1.png)
-4. Erstelle den Fork im Bereich deines persönlichen Nutzers als _Owner_. Die anderen Felder sind optional und können die Standardwerte behalten. Der Fork kann mit _Create Fork_ jetzt erstellt werden:
+4. Wenn du bereits einen Fork in der Vergangenheit des Projekts erstellt hast, wird kein neuer Fork benötigt. Bitte aktualisiere deinen Fork aber über den Button _Sync Fork_:
+   ![Fork aktualisieren](images/sync.png)
+5. Erstelle den Fork im Bereich deines persönlichen Nutzers als _Owner_. Die anderen Felder sind optional und können die Standardwerte behalten. Der Fork kann mit _Create Fork_ jetzt erstellt werden:
    ![Fork erstellen Details](images/fork2.png)
-5. Du verfügst jetzt über deine persönliche Kopie des FIPGuides,
+6. Du verfügst jetzt über deine persönliche Kopie des FIPGuides. Um Dateien zu bearbeiten drücke die Taste "." auf der Tastatur während du deinen Fork geöffnet hast oder ändere das ".com" in der URL zu ".dev" (_https://github.com/YOURNAME/fipguide.github.io_ wird zu _https://github.dev/YOURNAME/fipguide.github.io_). Hier kannst du Dateien bearbeiten. Mehr dazu in unter [Informationen bearbeiten](#Informationen_bearbeiten). Du kannst auch die Preview Fuktion nutzen, um eine Vorschau deiner Änderungen zu sehen.
+7. Nach deiner Bearbeitung der Dateien kannst du die Quellcodeverwaltung im Menü auf der linken Seite öffnen. Hier findest du einer Übersicht über alle deine vorgenommen Änderungen. Bitte stelle sicher, dass nur beabsichtigte Änderungen in dieser Übersicht sichtbar sind. Anschließend kannst du eine Nachricht eingeben. Diese dient als Kurzinfo über deiner vorgenommenen Änderungen zur späteren Identifizierung. Um die Anpassung zu Speichern drücke auf den Button _Commit und Push_, um die Änderungen in deinem Fork zu speichern:
+   ![Quellcodeverwaltung](images/commit.png)
+8. Wechsel nun zurück in deinen Fork. Drücke dazu das Menü links und wähle _Zu Repository wechseln_:
+   ![Zurück zum Repository](images/back.png)
+9. Nun kannst du zum späteren Zeitpunkt erneut Bearbeitungen vornehmen. Wenn die Änderungen auf der FIPGuide Website angezeigt werden sollen, müssen die Änderungen aus dem Fork in das Hauptrepository/projekt der Website überführt werden. Nutze dafür die Funktion _Contribute_ -> _Open Pull Request_:
+   ![Zum Hauptrepository contributen](images/contribute.png)
+10. Hier kann jetzt die Überführung der Änderungen angefordert werden (Pull Request). Wir prüfen alle eingehenden Änderungen auf fachliche und technische Korrektheit. Im Idealfall gibst du uns dafür eine passende Überschrift und bei Bedarf Details zu den Änderungen im Beschreibungsfeld. Anschließend kannst du deine Änderungen an uns übermitteln:
+    ![Pull Request](images/pr.png)
+11. Solange deine Änderungen noch nicht akzeptiert sind kannst du jederzeit noch Änderungen vornehmen, die Teil deines Pull Requests werden. Wir prüfen deine Änderungen und übernehmen sie anschließend in die Hauptwebsite. Vielen Dank für deiner Unterstützung. 🎉
 
-## Informationen bearbeiten
+# Bearbeitung
 
 ## Ordnerstruktur
 
 Die Dateien sind nach folgender Ordnerstruktur aufgebaut
 
 ```bash
-information
-├── companies [^1]
-│   └── <company X> [^2]
-│       ├── <company X>.png [^3]
-│       ├── <company X>_<lang>.md [^4]
-│       ├── <company X>_<lang>.json [^5]
-│       └── images [^6]
-│           ├── <image 1>
-│           └── <image 2>
-├── countries [^7]
-│   ├── index_<lang>.json [^8]
-│   └── <country A> [^9]
-│       ├── <country A>.png [^10]
-│       ├── <country A>.json [^11]
-│       ├── information_<lang>.md [^12]
-│       └── images [^13]
-│           ├── <image 3>
-│           └── <image 4>
-└── general [^14]
-    ├── generalFipGuides_<lang>.md [^15]
-    └── generalTravelGuides_<lang>.md [^16]
+FIPGuide
+├── ... (nicht relevant für fachliche Inhalte)
+├── content
+│   ├── country
+│   │   └── <country X>
+│   │       ├── images
+│   │       │   └── <images X>.webp
+│   │       ├── index.de.md
+│   │       └── index.en.md
+│   ├── news
+│   │   └── <news X>
+│   │       ├── images
+│   │       │   └── <images X>.webp
+│   │       ├── image.webp
+│   │       ├── index.de.md
+│   │       └── index.en.md
+│   ├── operator
+│   │   └── <operator X>
+│   │       ├── images
+│   │       │   └── <images X>.webp
+│   │       ├── logo.webp
+│   │       ├── index.de.md
+│   │       └── index.en.md
+│   └── ... (weitere Dateien für Datenschutzerklärung, Impressum, Kontakt, Startseite, ...)
+├── ... (nicht relevant für fachliche Inhalte)
 ```
 
 [^1]: Ordner für Informationen über Bahngesellschaften
@@ -65,7 +80,19 @@ information
 [^15]: Allgemeine Informationen über das Reisen mit FIP
 [^16]: Allgemeine Informationen zum Zugfahren in Europa
 
+## Informationen bearbeiten
+
+### Bahngesellschaft
+
+### Land
+
+## Neue Länder/Bahngesellschaften hinzufügen
+
 ## Dateiformate
+
+## Teschnische Anpassungen
+
+## FAQ - Häufige Fragen
 
 Genaue technische Schemas der JSON Dateien sind [im Frontend Repository](https://github.com/fipguide/frontend/tree/main/src/assets/json/schemas) zu finden.
 
