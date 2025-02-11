@@ -12,7 +12,8 @@ Diese [Github-Seite des Projekts](https://github.com/fipguide/fipguide.github.io
 
 1. Um Informationen bearbeiten zu können, musst du mit deinem GitHub Konto angemeldet sein. Wenn du noch kein kostenloses Konto besitzt, erstelle dir eins.
 2. Zur Qualitätssicherung kann nicht jeder direkt in diesem Repository Informationen bearbeiten. Daher musst du dir zuerst einen _Fork_ erstellen. Um einen Fork des Repositorys zu erstellen, öffne es zunächst: https://github.com/fipguide/fipguide.github.io
-3. Erstelle einen Fork mit dem Button: *Fork*:
+3. Erstelle einen Fork mit dem Button _Fork_:
+   ![Fork erstellen](images/fork1.png)
 
 ## Informationen bearbeiten
 
@@ -121,4 +122,4 @@ Sie besteht aus:
 
 TOBECREATED
 
-***
+---
