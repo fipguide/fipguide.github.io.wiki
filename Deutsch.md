@@ -1,4 +1,19 @@
-# Datenstruktur
+# Einstieg
+
+Dieses Wiki beschreibt, wie Informationen im FIPGuide angepasst und hinzugefügt werden können. Bei weiteren Fragen helfen wir unter nextstop@fipguide.org gerne.
+
+Dieser Guide richtet sich an Nutzerinnen und Nutzer ohne Vorerfahrung in der Nutzung von GitHub. Wenn du bereits Erfahrung mitbringst, kannst du deine eigene Entwicklungsumgebung nutzen und direkt zur [Ordnerstruktur](#Ordnerstruktur) springen, um zu sehen, welche Dateien du anpassen kannst.
+
+Wenn du Informationen beitragen möchtest, ohne sie selbst zu bearbeiten, schicke sie uns gerne einfach an nextstop@fipguide.org oder nutze under [Kontaktformular](https://fipguide.org/de/contact)
+
+# Vorbereitung
+
+Diese [Github-Seite des Projekts](https://github.com/fipguide/fipguide.github.io) und ihr Inhalt wird im folgenden als _Repository_ bezeichnet.
+Zur Qualitätssicherung kann nicht jeder direkt in diesem Repository Informationen bearbeiten. Daher musst du dir zuerst einen _Fork_ erstellen.
+
+Um einen Fork des Repositorys zu erstellen, öffne es zunächst: https://github.com/fipguide/fipguide.github.io
+
+## Informationen bearbeiten
 
 ## Ordnerstruktur
 
