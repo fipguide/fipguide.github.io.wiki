@@ -12,20 +12,20 @@ Diese [Github-Seite des Projekts](https://github.com/fipguide/fipguide.github.io
 
 1. Um Informationen bearbeiten zu können, musst du mit deinem GitHub Konto angemeldet sein. Wenn du noch kein kostenloses Konto besitzt, erstelle dir eins.
 2. Zur Qualitätssicherung kann nicht jeder direkt in diesem Repository Informationen bearbeiten. Daher musst du dir vor der ersten Bearbeitung einen _Fork_ erstellen. Um einen Fork des Repositorys zu erstellen, öffne es zunächst: https://github.com/fipguide/fipguide.github.io
-3. Erstelle einen Fork mit dem Button _Fork_:
+3. Erstelle einen Fork mit dem Button _Fork_:  
    ![Fork erstellen](images/fork1.png)
-4. Wenn du bereits einen Fork in der Vergangenheit des Projekts erstellt hast, wird kein neuer Fork benötigt. Bitte aktualisiere deinen Fork aber über den Button _Sync Fork_:
+4. Wenn du bereits einen Fork in der Vergangenheit des Projekts erstellt hast, wird kein neuer Fork benötigt. Bitte aktualisiere deinen Fork aber über den Button _Sync Fork_:  
    ![Fork aktualisieren](images/sync.png)
-5. Erstelle den Fork im Bereich deines persönlichen Nutzers als _Owner_. Die anderen Felder sind optional und können die Standardwerte behalten. Der Fork kann mit _Create Fork_ jetzt erstellt werden:
+5. Erstelle den Fork im Bereich deines persönlichen Nutzers als _Owner_. Die anderen Felder sind optional und können die Standardwerte behalten. Der Fork kann mit _Create Fork_ jetzt erstellt werden:  
    ![Fork erstellen Details](images/fork2.png)
 6. Du verfügst jetzt über deine persönliche Kopie des FIPGuides. Um Dateien zu bearbeiten drücke die Taste "." auf der Tastatur während du deinen Fork geöffnet hast oder ändere das ".com" in der URL zu ".dev" (_https://github.com/YOURNAME/fipguide.github.io_ wird zu _https://github.dev/YOURNAME/fipguide.github.io_). Hier kannst du Dateien bearbeiten. Mehr dazu in unter [Informationen bearbeiten](#Informationen_bearbeiten). Du kannst auch die Preview Fuktion nutzen, um eine Vorschau deiner Änderungen zu sehen.
-7. Nach deiner Bearbeitung der Dateien kannst du die Quellcodeverwaltung im Menü auf der linken Seite öffnen. Hier findest du einer Übersicht über alle deine vorgenommen Änderungen. Bitte stelle sicher, dass nur beabsichtigte Änderungen in dieser Übersicht sichtbar sind. Anschließend kannst du eine Nachricht eingeben. Diese dient als Kurzinfo über deiner vorgenommenen Änderungen zur späteren Identifizierung. Um die Anpassung zu Speichern drücke auf den Button _Commit und Push_, um die Änderungen in deinem Fork zu speichern:
+7. Nach deiner Bearbeitung der Dateien kannst du die Quellcodeverwaltung im Menü auf der linken Seite öffnen. Hier findest du einer Übersicht über alle deine vorgenommen Änderungen. Bitte stelle sicher, dass nur beabsichtigte Änderungen in dieser Übersicht sichtbar sind. Anschließend kannst du eine Nachricht eingeben. Diese dient als Kurzinfo über deiner vorgenommenen Änderungen zur späteren Identifizierung. Um die Anpassung zu Speichern drücke auf den Button _Commit und Push_, um die Änderungen in deinem Fork zu speichern:  
    ![Quellcodeverwaltung](images/commit.png)
-8. Wechsel nun zurück in deinen Fork. Drücke dazu das Menü links und wähle _Zu Repository wechseln_:
+8. Wechsel nun zurück in deinen Fork. Drücke dazu das Menü links und wähle _Zu Repository wechseln_:  
    ![Zurück zum Repository](images/back.png)
-9. Nun kannst du zum späteren Zeitpunkt erneut Bearbeitungen vornehmen. Wenn die Änderungen auf der FIPGuide Website angezeigt werden sollen, müssen die Änderungen aus dem Fork in das Hauptrepository/projekt der Website überführt werden. Nutze dafür die Funktion _Contribute_ -> _Open Pull Request_:
+9. Nun kannst du zum späteren Zeitpunkt erneut Bearbeitungen vornehmen. Wenn die Änderungen auf der FIPGuide Website angezeigt werden sollen, müssen die Änderungen aus dem Fork in das Hauptrepository/projekt der Website überführt werden. Nutze dafür die Funktion _Contribute_ -> _Open Pull Request_:  
    ![Zum Hauptrepository contributen](images/contribute.png)
-10. Hier kann jetzt die Überführung der Änderungen angefordert werden (Pull Request). Wir prüfen alle eingehenden Änderungen auf fachliche und technische Korrektheit. Im Idealfall gibst du uns dafür eine passende Überschrift und bei Bedarf Details zu den Änderungen im Beschreibungsfeld. Anschließend kannst du deine Änderungen an uns übermitteln:
+10. Hier kann jetzt die Überführung der Änderungen angefordert werden (Pull Request). Wir prüfen alle eingehenden Änderungen auf fachliche und technische Korrektheit. Im Idealfall gibst du uns dafür eine passende Überschrift und bei Bedarf Details zu den Änderungen im Beschreibungsfeld. Anschließend kannst du deine Änderungen an uns übermitteln:  
     ![Pull Request](images/pr.png)
 11. Solange deine Änderungen noch nicht akzeptiert sind kannst du jederzeit noch Änderungen vornehmen, die Teil deines Pull Requests werden. Wir prüfen deine Änderungen und übernehmen sie anschließend in die Hauptwebsite. Vielen Dank für deiner Unterstützung. 🎉
 
@@ -39,46 +39,62 @@ Die Dateien sind nach folgender Ordnerstruktur aufgebaut
 FIPGuide
 ├── ... (nicht relevant für fachliche Inhalte)
 ├── content
-│   ├── country
-│   │   └── <country X>
-│   │       ├── images
-│   │       │   └── <images X>.webp
-│   │       ├── index.de.md
-│   │       └── index.en.md
-│   ├── news
-│   │   └── <news X>
-│   │       ├── images
-│   │       │   └── <images X>.webp
-│   │       ├── image.webp
-│   │       ├── index.de.md
-│   │       └── index.en.md
-│   ├── operator
-│   │   └── <operator X>
-│   │       ├── images
-│   │       │   └── <images X>.webp
-│   │       ├── logo.webp
-│   │       ├── index.de.md
-│   │       └── index.en.md
+│   ├── country #1
+│   │   └── <country X> #2
+│   │       ├── images #3
+│   │       │   └── <image X>.webp #4
+│   │       ├── index.de.md #5
+│   │       └── index.en.md #6
+│   ├── news #7
+│   │   └── <news X> #8
+│   │       ├── images #9
+│   │       │   └── <image X>.webp #10
+│   │       ├── image.webp #11
+│   │       ├── index.de.md #12
+│   │       └── index.en.md #13
+│   ├── operator #14
+│   │   └── <operator X> #15
+│   │       ├── images #16
+│   │       │   └── <image X>.webp #17
+│   │       ├── logo.webp #18
+│   │       ├── index.de.md #19
+│   │       └── index.en.md #20
 │   └── ... (weitere Dateien für Datenschutzerklärung, Impressum, Kontakt, Startseite, ...)
 ├── ... (nicht relevant für fachliche Inhalte)
 ```
 
-[^1]: Ordner für Informationen über Bahngesellschaften
-[^2]: Eine bestimmte Bahngesellschaft z.B. DB, SNCF oder PKP
-[^3]: Das Logo der Bahngesellschaft als PNG Datei
-[^4]: Der Informationstext über die Bahngesellschaft pro Sprache. Infos zur Datei unter [Dateiformate](#bahngesellschaft-informationen)
-[^5]: Metadaten für die Bahngesellschaft pro Sprache. Infos zur Datei unter [Dateiformate](#bahngesellschaft-metadaten)
-[^6]: Ordner für Bilder die auf der Seite der Bahngesellschaft angezeigt werden soll
-[^7]: Ordner für Informationen über Länder.
-[^8]: Metadaten über die Länder pro Sprache. Notwendig zur Generierung des Menüs im FIPGuide. Infos zur Datei unter [Dateiformate](#länder-index)
-[^9]: Ein bestimmtes Land z.B. Deutschland, Frankreich oder Polen.
-[^10]: Die Flagge des Landes in 72x72 Pixel PNG Datei. Zur Zeit wird [twemoji](https://github.com/twitter/twemoji) genutzt.
-[^11]: Metadaten für das Land. Notwendig zum Anzeigen der dazugehörigen Bahngesellschaften. Infos zur Datei unter [Dateiformate](#land-metadaten)
-[^12]: Der Informationstext über das Land pro Sprache. Infos zur Datei unter [Dateiformate](#land-informationen)
-[^13]: Ordner für Bilder die auf der Seite des Landes angezeigt werden sollen
-[^14]: Ordner für allgemeine Informationen auf der Seite des FIPGuides
-[^15]: Allgemeine Informationen über das Reisen mit FIP
-[^16]: Allgemeine Informationen zum Zugfahren in Europa
+**#1**: Übergeordneter Ordner für Länder.
+**#2**: Ein Ordner pro Land für Informationen über dieses. Bezeichnung: _Englischer Name des Landes_  
+**#3**: Bilderordner des Landes. Bezeichnung: _images_
+**#4**: Alle Bilder eines Landes, bevorzugt im .webp Format.  
+**#5**: Artikel mit Landesinformationen in deutscher Sprache. Bezeichnung: _index.de.md_  
+**#6**: Artikel mit Landesinformationen in englischer Sprache. Bezeichnung: _index.en.md_
+**#7**: Übergeordneter Ordner für Newsartikel.
+**#8**: Ein Ordner pro Newsartikel. Bezeichnung: _aufsteigende Zahl_  
+**#9**: Zusätzlicher Bilderordner des Newsartikels. Optional bei Bedarf. Bezeichnung: _images_
+**#10**: Zusätzliche Bilder eines Newsartikels, bevorzugt im .webp Format.  
+**#11**: Vorschaubild eines Newsartikels welches auf der Artikelseite und in der Vorschau auf der Startseite angezeigt wird im .webp Format.  
+**#12**: Newsartikel in deutscher Sprache. Bezeichnung: _index.de.md_  
+**#13**: Newsartikel in englischer Sprache. Bezeichnung: _index.en.md_  
+**#14**: Übergeordneter Ordner für Bahnbetreiber.  
+**#15**: Ein Ordner pro Bahnbetreiber für Informationen über diesen. Bezeichnung: _Abkürzung des Bahnbetreibers_  
+**#16**: Bilderordner des Bahnbetreibers. Bezeichnung: _images_  
+**#17**: Alle Bilder eines Bahnbetreibers, bevorzugt im .webp Format.  
+**#18**: Logo des Bahnbetreiber als .webp mit transparentem Hintergrund. Bezeichnung: _logo.webp_  
+**#19**: Artikel mit Informationen zum Bahnbetreiber in deutscher Sprache. Bezeichnung: _index.de.md_  
+**#20**: Artikel mit Informationen zum Bahnbetreiber in englischer Sprache. Bezeichnung: _index.en.md_
+
+## Format
+
+Für das Schreiben von Textinhalten wird das Markdown Format genutzt. Markdown ist eine einfache Auszeichnungssprache, die es ermöglicht, Text in einem leicht lesbaren und bearbeitbaren Format zu schreiben. Im Internet sind zahlreiche Anleitungen für die Formattierung mit Markdown zu finden, z.B. der [Github Markdown Guide](https://docs.github.com/de/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
+
+## Mehrsprachigkeit
+
+Inhalte in verschiedenen Sprachen werden durch die Verwendung von Sprachkürzeln in den Dateinamen codiert. Beispielsweise wird eine deutsche Version einer Datei mit dem Suffix `.de.md` und eine englische Version mit dem Suffix `.en.md` versehen. Diese Suffixe werden automatisch erkannt und die Inhalte werden in der entsprechend Spracheinstellungen der Website dargestellt.
+
+## Lizenzrechte von Bildern
+
+Es dürfen nur lizenzfreie Bilder verwendet werden, die für nicht-kommerzielle Nutzung freigegeben sind. Im Idealfall sollten diese Bilder keine Urhebernennung erfordern. Falls eine Urhebernennung notwendig ist, muss der Name des Erstellers im Text beim Bild angegeben werden.
 
 ## Informationen bearbeiten
 
@@ -88,68 +104,6 @@ FIPGuide
 
 ## Neue Länder/Bahngesellschaften hinzufügen
 
-## Dateiformate
-
-## Teschnische Anpassungen
+## Technische Anpassungen
 
 ## FAQ - Häufige Fragen
-
-Genaue technische Schemas der JSON Dateien sind [im Frontend Repository](https://github.com/fipguide/frontend/tree/main/src/assets/json/schemas) zu finden.
-
-### Bahngesellschaft Informationen
-
-Die Datei `information/companies/<company>/<company>_<lang>.md` enthält Informationen zur jeweiligen Bahngesellschaft.
-
-Folgende Überschriften erkannt und mit dem passenden Text pro Sprache dargestellt:
-
-- `generellInformation`
-- `reservations`
-- `validityOfFipTickets`
-- `summaryOfParticularities`
-- `trainCategories`
-- `ticketPurchase`
-- `arrivals`
-- `borders`
-- `reducedTickets`
-- `specialTariffRules`
-
-Angegebene Informationen sollten soweit möglich mit Quellen hinterlegt werden. Dazu kann eine Fußnote erstellt werden.
-
-```bash
-Information.[^1]
-
-[^1]: Quelle
-```
-
-### Bahngesellschaft Metadaten
-
-Die Datei `information/companies/<company>/<company>_<lang>.json` enthält Metadaten die zum Anzeigen der Bahngesellschaft des Landes angegeben werden.
-
-- `name: string` der geläufigste Name der Bahngesellschaft in der jeweiligen Sprache
-- `abbreviation: string` die Abkürzung der Bahngesellschaft
-- `authors: string[]` eine Liste der Autoren der Informationen der Bahngesellschaft
-- `created: "YYYY-MM-DD"` Datum der Erstellung
-- `edited: "YYYY-MM-DD"` Datum der letzten Aktualisierung
-
-### Länder Index
-
-Die Datei `information/countries/index_<lang>.json` enthält Metadaten die zum Anzeigen der Länder im Menü in der jeweiligen Sprache notwendig sind.
-Eine Liste aus Objekten die jeweils besteht aus:
-
-- `name: string` der Name des Landes in der jeweiligen Sprache
-- `path: string` der Pfad zu Informationen des Landes
-
-### Land Metadaten
-
-Die Datei `information/countries/<country>/<country>_<lang>.json` enthält Metadaten die zum Anzeigen der passenden Bahngesellschaften des Landes angegeben werden.
-Sie besteht aus:
-
-- `insideEu: boolean` gibt an, ob das Land Mitglied der europäischen Union ist
-- `fipCompanys: string[]` eine Liste der Bahngesellschaften des Landes die FIP akzeptieren. In der Liste muss der Pfad der Bahngesellschaft angegeben werden.
-- `nonFipCompanies: string[]` eine Liste der Unternehmen, die kein FIP akzeptieren.
-
-### Land Informationen
-
-TOBECREATED
-
----
