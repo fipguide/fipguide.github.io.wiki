@@ -2,7 +2,7 @@
 
 Dieses Wiki beschreibt, wie Informationen im FIPGuide angepasst und hinzugefügt werden können. Bei weiteren Fragen helfen wir unter nextstop@fipguide.org gerne.
 
-Dieser Guide richtet sich an Nutzerinnen und Nutzer ohne Vorerfahrung in der Nutzung von GitHub. Wenn du bereits Erfahrung mitbringst, kannst du deine eigene Entwicklungsumgebung nutzen und direkt zur [Ordnerstruktur](#Ordnerstruktur) springen, um zu sehen, welche Dateien du anpassen kannst.
+Dieser Guide richtet sich an Nutzerinnen und Nutzer ohne Vorerfahrung in der Nutzung von GitHub. Wenn du bereits Erfahrung mitbringst, kannst du deine eigene Entwicklungsumgebung nutzen und direkt zur [Ordnerstruktur](##Ordnerstruktur) springen, um zu sehen, welche Dateien du anpassen kannst.
 
 Wenn du Informationen beitragen möchtest, ohne sie selbst zu bearbeiten, schicke sie uns gerne einfach an nextstop@fipguide.org oder nutze unser [Kontaktformular](https://fipguide.org/de/contact)
 
@@ -98,12 +98,93 @@ Es dürfen nur lizenzfreie Bilder verwendet werden, die für nicht-kommerzielle 
 
 ## Informationen bearbeiten
 
+Bestehende Informationen im Markdown Format können einfach angepasst werden. Wenn möglich sollten Informationen immer mindestens in Deutsch und Englisch angepasst werden.
+
+Die Bestehenden Vorlagen und Strukturen können als Orientierung genutzt werden, Abweichungen vom Standard sind in angemessenen Situationen gerne möglich. Ein einheitliches Gesamtbild sollte jedoch zur einfacheren Orientierung versucht werden zu bewahren.
+
+Eine Textseite beginnt immer mit einem Abschnitt aus mindestens folgenden Metadaten:
+
+```
+---
+date: "<Datum im Format YYYY-MM-DD>"
+draft: <Veröffentlichungsstatus true/false>
+title: "<Landesname oder Abkürzung der Bahngesellschaft in Sprache der Seite>"
+---
+```
+
+Soweit möglich sollen Informationen mit einer Quelle belegt werden:
+
+```
+Diese Information soll belegt werden. [^1]
+
+... Am Ende der Seite...
+
+[^1]: [Meine Quellenwebsite](https://www.bahn.de)
+```
+
 ### Bahngesellschaft
+
+Beim Bearbeiter einer Bahngesellschaft sind zusätzlich folgende Metadaten zu beachten:
+
+```
+country:
+  - "<Name des Landes wo der Betreiber fährt in Englisch 1>"
+  - "<Name des Landes wo der Betreiber fährt in Englisch 2>"
+```
+
+Die zusätzlichen Metadaten sind wichtig für die Zuordnung zwischen Betreiber und Land und zur automatischen Menügenerierung.
 
 ### Land
 
+Beim Bearbeiter eines Lands sind zusätzlich folgende Metadaten als Gegenstück zur Bahngesellschaft zu beachten:
+
+```
+country: "<Name des Landes in Englisch>"
+```
+
+Die zusätzlichen Metadaten sind wichtig für die Zuordnung zwischen Betreiber und Land und zur automatischen Menügenerierung.
+
+### Spezialformatierungen
+
+Bestimmte Formatierungen können nativ nicht mit MArkdown realisiert werden und erfordern benutzerdefinierte HTML Formatierung. Einige Anwendungsfälle sind bereits als eigene FIP Vorlagen definiert:
+
+#### Informationen ausklappen
+
+Um Informationen nicht direkt anzuzeigen, sondern ausklappbar zu gestalen, kann der `expander` Shortcode verwendet werden.
+
+```
+{{< expander "<Überschrift>" >}}
+<Ausgeklappter Text>
+{{< /expander >}}
+```
+
+Beispiel:  
+![Informationen ausklappen](images/expander.png)
+
+#### Texthervorhebungen
+
+Um bestimmte Informationen hervorzuheben oder zu kennzeichnen kann der Shortcode `highlight` verwendet werden. Dabei sind die Hervorhebungsoptionen `tip`, `inofficial` und `important` verfügbar:
+
+```
+{{< highlight "<Hervorhebungsoption>" "<Überschrift>" >}}
+<hervorgehobener Text>
+{{< /highlight >}}
+```
+
+Beispiel:  
+![hervorgehobener Text](images/highlight.png)
+
+Zusätzlich sind weitere [vordefinierte Shortcodes](https://gohugo.io/content-management/shortcodes/) verfügbar.
+Weitere Spezialformatierungen können mithilfe von [HUGO Shortcodes](https://gohugo.io/templates/shortcode/) erstellt werden.
+
 ## Neue Länder/Bahngesellschaften hinzufügen
+
+Beim Hinzufügen von neuen Inhalt muss zunächst ein neuer Ordner für das Land oder die Bahngesellschaft angelegt werden ([Siehe Ordnerstruktur](##Ordnerstruktur)). Anschließend kann für die Erstellung der Informationen die Vorlagen aus dem Ordner `/archetypes/` genutzt werden. Dabei sollte auch das Ausfüllen der erforderlichen Metadaten beachtet werden. Bei Bahngesellschaften und Newsartikel sollte auch das passende Logo bzw. Vorschaubild hinterlegt werden.
 
 ## Technische Anpassungen
 
+Der FIPGuide nutzt HUGO als Website Generator. Für tiefergreifende Anpassungen und Formatierungen empfehlen wir die [offizielle Dokumentation](https://gohugo.io/documentation/) außerdem gibt es auch viele anderen hilfreiche Tutorials im Internet.
+
 ## FAQ - Häufige Fragen
+
+Hier werden noch häufige Fragen eingefügt.
