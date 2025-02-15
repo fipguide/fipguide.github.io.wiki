@@ -63,15 +63,15 @@ FIPGuide
 ├── ... (nicht relevant für fachliche Inhalte)
 ```
 
-**#1**: Übergeordneter Ordner für Länder.
+**#1**: Übergeordneter Ordner für Länder.  
 **#2**: Ein Ordner pro Land für Informationen über dieses. Bezeichnung: _Englischer Name des Landes_  
-**#3**: Bilderordner des Landes. Bezeichnung: _images_
+**#3**: Bilderordner des Landes. Bezeichnung: _images_  
 **#4**: Alle Bilder eines Landes, bevorzugt im .webp Format.  
 **#5**: Artikel mit Landesinformationen in deutscher Sprache. Bezeichnung: _index.de.md_  
-**#6**: Artikel mit Landesinformationen in englischer Sprache. Bezeichnung: _index.en.md_
-**#7**: Übergeordneter Ordner für Newsartikel.
+**#6**: Artikel mit Landesinformationen in englischer Sprache. Bezeichnung: _index.en.md_  
+**#7**: Übergeordneter Ordner für Newsartikel.  
 **#8**: Ein Ordner pro Newsartikel. Bezeichnung: _aufsteigende Zahl_  
-**#9**: Zusätzlicher Bilderordner des Newsartikels. Optional bei Bedarf. Bezeichnung: _images_
+**#9**: Zusätzlicher Bilderordner des Newsartikels. Optional bei Bedarf. Bezeichnung: _images_  
 **#10**: Zusätzliche Bilder eines Newsartikels, bevorzugt im .webp Format.  
 **#11**: Vorschaubild eines Newsartikels welches auf der Artikelseite und in der Vorschau auf der Startseite angezeigt wird im .webp Format.  
 **#12**: Newsartikel in deutscher Sprache. Bezeichnung: _index.de.md_  

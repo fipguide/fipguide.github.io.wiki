@@ -63,15 +63,15 @@ FIPGuide
 ├── ... (not relevant for content)
 ```
 
-**#1**: Parent folder for countries.
+**#1**: Parent folder for countries.  
 **#2**: One folder per country for information about it. Name: _English name of the country_  
-**#3**: Image folder of the country. Name: _images_
+**#3**: Image folder of the country. Name: _images_  
 **#4**: All images of a country, preferably in .webp format.  
 **#5**: Article with country information in German. Name: _index.de.md_  
-**#6**: Article with country information in English. Name: _index.en.md_
-**#7**: Parent folder for news articles.
+**#6**: Article with country information in English. Name: _index.en.md_  
+**#7**: Parent folder for news articles.  
 **#8**: One folder per news article. Name: _ascending number_  
-**#9**: Additional image folder of the news article. Optional if needed. Name: _images_
+**#9**: Additional image folder of the news article. Optional if needed. Name: _images_  
 **#10**: Additional images of a news article, preferably in .webp format.  
 **#11**: Preview image of a news article displayed on the article page and in the preview on the homepage in .webp format.  
 **#12**: News article in German. Name: _index.de.md_  
