@@ -112,6 +112,8 @@ title: "<Landesname oder Abkürzung der Bahngesellschaft in Sprache der Seite>"
 ---
 ```
 
+Bitte update das `date` auf das aktuelle Datum, wenn du Informationen anpasst.
+
 Soweit möglich sollen Informationen mit einer Quelle belegt werden:
 
 ```

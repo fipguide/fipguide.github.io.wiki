@@ -112,6 +112,8 @@ title: "<Country name or abbreviation of the railway company in the language of 
 ---
 ```
 
+Please update the `date` to the current date when you adjust information.
+
 As far as possible, information should be supported with a source:
 
 ```
