@@ -6,6 +6,8 @@ Dieser Guide richtet sich an Nutzerinnen und Nutzer ohne Vorerfahrung in der Nut
 
 Wenn du Informationen beitragen möchtest, ohne sie selbst zu bearbeiten, schicke sie uns gerne einfach an nextstop@fipguide.org oder nutze unser [Kontaktformular](https://fipguide.org/de/contact)
 
+Der aktuellen Bearbeitungsstand der Informationen für Betreiber ist hier zu finden: [Content Status](https://github.com/orgs/fipguide/projects/3)
+
 # Vorbereitung
 
 Diese [Github-Seite des Projekts](https://github.com/fipguide/fipguide.github.io) und ihr Inhalt wird im folgenden als _Repository_ bezeichnet.

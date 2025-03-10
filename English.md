@@ -6,6 +6,8 @@ This guide is aimed at users without prior experience using GitHub. If you alrea
 
 If you want to contribute information without editing it yourself, feel free to send it to us at nextstop@fipguide.org or use our [contact form](https://fipguide.org/en/contact).
 
+You can see the current information status for operators here: [Content Status](https://github.com/orgs/fipguide/projects/3)
+
 # Preparation
 
 This [GitHub page of the project](https://github.com/fipguide/fipguide.github.io) and its content will be referred to as the _repository_.
