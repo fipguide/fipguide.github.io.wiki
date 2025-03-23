@@ -170,7 +170,7 @@ Beispiel:
 Um bestimmte Informationen hervorzuheben oder zu kennzeichnen kann der Shortcode `highlight` verwendet werden. Dabei sind die Hervorhebungsoptionen `tip`, `inofficial` und `important` verfügbar:
 
 ```
-{{< highlight "<Hervorhebungsoption>" "<Überschrift>" >}}
+{{< highlight "<Hervorhebungsoption>" >}}
 <hervorgehobener Text>
 {{< /highlight >}}
 ```

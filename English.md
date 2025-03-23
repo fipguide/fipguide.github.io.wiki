@@ -170,7 +170,7 @@ Example:
 To highlight or mark certain information, the `highlight` shortcode can be used. The highlighting options `tip`, `inofficial`, and `important` are available:
 
 ```
-{{< highlight "<Highlight option>" "<Heading>" >}}
+{{< highlight "<Highlight option>">}}
 <Highlighted text>
 {{< /highlight >}}
 ```
