@@ -58,9 +58,8 @@ FIPGuide
 │   │   └── <operator X> #15
 │   │       ├── images #16
 │   │       │   └── <image X>.webp #17
-│   │       ├── logo.webp #18
-│   │       ├── index.de.md #19
-│   │       └── index.en.md #20
+│   │       ├── index.de.md #18
+│   │       └── index.en.md #29
 │   └── ... (other files for privacy policy, imprint, contact, homepage, ...)
 ├── ... (not relevant for content)
 ```
@@ -82,9 +81,8 @@ FIPGuide
 **#15**: One folder per railway operator for information about it. Name: _abbreviation of the railway operator_  
 **#16**: Image folder of the railway operator. Name: _images_  
 **#17**: All images of a railway operator, preferably in .webp format.  
-**#18**: Logo of the railway operator as .webp with a transparent background. Name: _logo.webp_  
-**#19**: Article with information about the railway operator in German. Name: _index.de.md_  
-**#20**: Article with information about the railway operator in English. Name: _index.en.md_
+**#18**: Article with information about the railway operator in German. Name: _index.de.md_  
+**#19**: Article with information about the railway operator in English. Name: _index.en.md_
 
 ## Format
 
@@ -183,7 +181,9 @@ Further custom formatting can be created using [HUGO shortcodes](https://gohugo.
 
 ## Adding new Countries/Railway Companies
 
-When adding new content, a new folder for the country or railway company must first be created ([See Folder Structure](#folder_structure)). Then, the templates from the `/archetypes/` folder can be used to create the information. The required metadata should also be filled out. For railway companies and news articles, the appropriate logo or preview image should also be provided as `.webp`.
+When adding new content, a new folder for the country or railway company must first be created ([See Folder Structure](#folder_structure)). Then, the templates from the `/archetypes/` folder can be used to create the information. The required metadata should also be filled out. For news articles, the appropriate preview image should also be added as a `.webp` file.
+
+The folder structure and a look at existing countries and railway companies can serve as a guide.
 
 ## Technical Adjustments
 

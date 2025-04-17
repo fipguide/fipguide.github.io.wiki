@@ -58,9 +58,8 @@ FIPGuide
 │   │   └── <operator X> #15
 │   │       ├── images #16
 │   │       │   └── <image X>.webp #17
-│   │       ├── logo.webp #18
-│   │       ├── index.de.md #19
-│   │       └── index.en.md #20
+│   │       ├── index.de.md #18
+│   │       └── index.en.md #19
 │   └── ... (weitere Dateien für Datenschutzerklärung, Impressum, Kontakt, Startseite, ...)
 ├── ... (nicht relevant für fachliche Inhalte)
 ```
@@ -82,9 +81,8 @@ FIPGuide
 **#15**: Ein Ordner pro Bahnbetreiber für Informationen über diesen. Bezeichnung: _Abkürzung des Bahnbetreibers_  
 **#16**: Bilderordner des Bahnbetreibers. Bezeichnung: _images_  
 **#17**: Alle Bilder eines Bahnbetreibers, bevorzugt im .webp Format.  
-**#18**: Logo des Bahnbetreiber als .webp mit transparentem Hintergrund. Bezeichnung: _logo.webp_  
-**#19**: Artikel mit Informationen zum Bahnbetreiber in deutscher Sprache. Bezeichnung: _index.de.md_  
-**#20**: Artikel mit Informationen zum Bahnbetreiber in englischer Sprache. Bezeichnung: _index.en.md_
+**#18**: Artikel mit Informationen zum Bahnbetreiber in deutscher Sprache. Bezeichnung: _index.de.md_  
+**#19**: Artikel mit Informationen zum Bahnbetreiber in englischer Sprache. Bezeichnung: _index.en.md_
 
 ## Format
 
@@ -183,7 +181,9 @@ Weitere eigene Spezialformatierungen können mithilfe von [HUGO Shortcodes](http
 
 ## Neue Länder/Bahngesellschaften hinzufügen
 
-Beim Hinzufügen von neuen Inhalt muss zunächst ein neuer Ordner für das Land oder die Bahngesellschaft angelegt werden ([Siehe Ordnerstruktur](#ordnerstruktur)). Anschließend kann für die Erstellung der Informationen die Vorlagen aus dem Ordner `/archetypes/` genutzt werden. Dabei sollte auch das Ausfüllen der erforderlichen Metadaten beachtet werden. Bei Bahngesellschaften und Newsartikel sollte auch das passende Logo bzw. Vorschaubild als `.webp` hinterlegt werden.
+Beim Hinzufügen von neuen Inhalt muss zunächst ein neuer Ordner für das Land oder die Bahngesellschaft angelegt werden ([Siehe Ordnerstruktur](#ordnerstruktur)). Anschließend kann für die Erstellung der Informationen die Vorlagen aus dem Ordner `/archetypes/` genutzt werden. Dabei sollte auch das Ausfüllen der erforderlichen Metadaten beachtet werden. Bei Newsartikel sollte auch das passende Vorschaubild als `.webp` hinterlegt werden.
+
+Als Orientierung hilft die Ordnerstruktur und der Blick in bestehende Länder und Bahngesellschaften.
 
 ## Technische Anpassungen
 
