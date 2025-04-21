@@ -109,6 +109,7 @@ A text page always begins with a section of at least the following metadata:
 date: "<Date in the format YYYY-MM-DD>"
 draft: <Publication status true/false>
 title: "<Country name or abbreviation of the railway company in the language of the page>"
+description: "<Short description of the content for preview/search engines/links>"
 ---
 ```
 
