@@ -156,10 +156,12 @@ Certain formatting cannot be achieved natively with Markdown and requires custom
 To display information in a collapsible manner, the `expander` shortcode can be used.
 
 ```
-{{< expander "<Heading>" >}}
+{{< expander "<Heading>" <expander-group> >}}
 <Expanded text>
 {{< /expander >}}
 ```
+
+The expander-group is used to group multiple expanders. Only one expander per group can be open at a time. If multiple expanders are present in a group, the last opened expander will close when a new expander is opened.
 
 Example:  
 ![Expand Information](images/expander.png)

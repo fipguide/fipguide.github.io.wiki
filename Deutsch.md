@@ -156,10 +156,12 @@ Bestimmte Formatierungen können nativ nicht mit Markdown realisiert werden und 
 Um Informationen nicht direkt anzuzeigen, sondern ausklappbar zu gestalen, kann der `expander` Shortcode verwendet werden.
 
 ```
-{{< expander "<Überschrift>" >}}
+{{< expander "<Überschrift>" <expander-gruppe> >}}
 <Ausgeklappter Text>
 {{< /expander >}}
 ```
+
+Die expander-Gruppe dient zur Gruppierung mehrerer Expander. Es kann immer nur ein Expander pro Gruppe geöffnet sein. Wenn mehrere Expander in einer Gruppe vorhanden sind, wird der zuletzt geöffnete Expander geschlossen, wenn ein neuer Expander geöffnet wird.
 
 Beispiel:  
 ![Informationen ausklappen](images/expander.png)
