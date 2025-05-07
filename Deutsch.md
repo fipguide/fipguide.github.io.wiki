@@ -106,14 +106,11 @@ Eine Textseite beginnt immer mit einem Abschnitt aus mindestens folgenden Metada
 
 ```
 ---
-date: "<Datum im Format YYYY-MM-DD>"
 draft: <Veröffentlichungsstatus true/false>
 title: "<Landesname oder Abkürzung der Bahngesellschaft in Sprache der Seite>"
 description: "<Kurze Beschreibung des Inhalts für Vorschau/Suchmaschinen/Links>"
 ---
 ```
-
-Bitte update das `date` auf das aktuelle Datum, wenn du Informationen anpasst.
 
 Soweit möglich sollen Informationen mit einer Quelle belegt werden:
 
