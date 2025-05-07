@@ -153,9 +153,9 @@ Bestimmte Formatierungen können nativ nicht mit Markdown realisiert werden und 
 Um Informationen nicht direkt anzuzeigen, sondern ausklappbar zu gestalen, kann der `expander` Shortcode verwendet werden.
 
 ```
-{{< expander "<Überschrift>" <expander-gruppe> >}}
+{{% expander "<Überschrift>" <expander-gruppe> %}}
 <Ausgeklappter Text>
-{{< /expander >}}
+{{% /expander %}}
 ```
 
 Die expander-Gruppe dient zur Gruppierung mehrerer Expander. Es kann immer nur ein Expander pro Gruppe geöffnet sein. Wenn mehrere Expander in einer Gruppe vorhanden sind, wird der zuletzt geöffnete Expander geschlossen, wenn ein neuer Expander geöffnet wird.
@@ -168,9 +168,9 @@ Beispiel:
 Um bestimmte Informationen hervorzuheben oder zu kennzeichnen kann der Shortcode `highlight` verwendet werden. Dabei sind die Hervorhebungsoptionen `tip`, `inofficial` und `important` verfügbar:
 
 ```
-{{< highlight "<Hervorhebungsoption>" >}}
+{{%  highlight "<Hervorhebungsoption>" %}}
 <hervorgehobener Text>
-{{< /highlight >}}
+{{%  /highlight %}}
 ```
 
 Beispiel:  
@@ -191,4 +191,11 @@ Der FIPGuide nutzt HUGO als Website Generator. Für tiefergreifende Anpassungen 
 
 ## FAQ - Häufige Fragen
 
-Hier werden noch häufige Fragen eingefügt.
+### Wie kann ein Zeilenumbruch erzeugt werden?
+
+<details>
+<summary>Antwort</summary>
+
+Ein Zeilenumbruch wird erzeugt, indem das Ende der Zeile mit ` \` abgeschlossen wird. Bitte keine doppelten Leerzeichen verwenden. Dies ist zwar gültiges Markdown, macht den Text im Editor jedoch weniger lesbar.
+
+</details>

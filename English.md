@@ -153,9 +153,9 @@ Certain formatting cannot be achieved natively with Markdown and requires custom
 To display information in a collapsible manner, the `expander` shortcode can be used.
 
 ```
-{{< expander "<Heading>" <expander-group> >}}
+{{%  expander "<Heading>" <expander-group> %}}
 <Expanded text>
-{{< /expander >}}
+{{%  /expander %}}
 ```
 
 The expander-group is used to group multiple expanders. Only one expander per group can be open at a time. If multiple expanders are present in a group, the last opened expander will close when a new expander is opened.
@@ -168,9 +168,9 @@ Example:
 To highlight or mark certain information, the `highlight` shortcode can be used. The highlighting options `tip`, `inofficial`, and `important` are available:
 
 ```
-{{< highlight "<Highlight option>">}}
+{{%  highlight "<Highlight option>"%}}
 <Highlighted text>
-{{< /highlight >}}
+{{%  /highlight %}}
 ```
 
 Example:  
@@ -191,4 +191,11 @@ The FIPGuide uses HUGO as a website generator. For more in-depth adjustments and
 
 ## FAQ - Frequently Asked Questions
 
-Frequently asked questions will be added here.
+### How can a line break be created?
+
+<details>
+<summary>Answer</summary>
+
+A line break is created by ending the line with ` \`. Please do not use double white spaces. This is valid markdown, but makes the text less readable in the editor.
+
+</details>
